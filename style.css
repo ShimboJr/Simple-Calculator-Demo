@@ -1,0 +1,110 @@
+:root{
+    --bg-color: #EDF1F4;
+    --button-bg: #E1EAF3;
+    --primary-blue: #1F64A8;
+    --light-blue: #9AB7D3;
+    --operator-brown: #8A611F;
+    --equal-btn: #8B621F;
+    --danger-red: #D53A33;
+    --white: #F6F6F6;
+    --divider: #D7DDE2;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2vh;
+}
+
+h2 {
+    color: var(--primary-blue);
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+#display {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#calculator {
+    background-color: var(--bg-color);
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 400px;
+    overflow: hidden;
+}
+
+#inputDisplay {
+    padding: 20px;
+    font-size: 2.7rem;
+    text-align: left;
+    border: none;
+    width: auto;
+    height: auto;
+    resize: none;
+    background: transparent;
+    color: var(--primary-blue);
+}
+
+#outputDisplay {
+    padding: 10px;
+    font-size: 2.7rem;
+    text-align: left;
+    border: none;
+    background: transparent;
+    color: var(--primary-blue);
+}
+#keyPad {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+button {
+    margin: 4px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: var(--button-bg);
+    color: var(--primary-blue);
+    border: none;
+    font-size: 2.5rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.clear-btn {
+    color: var(--danger-red);
+}
+
+.btn-op {
+    color: var(--operator-brown);
+}
+
+.btn-eq {
+    background-color: var(--equal-btn);
+    color: var(--white);
+}
+
+.toolbar {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    padding: 12px 24px;
+    border-top: 1px solid #e0e0e0;
+}
+
+.toolbar-btn {
+    width: 36px;
+    height: 36px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.backspace-btn {
+    color: #8d6e63;
+}
